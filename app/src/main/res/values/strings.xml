@@ -1,0 +1,5 @@
+<resources>
+    <string name="app_name">BookDepository</string>
+    <string name="book_readed_label">Прочтена?</string>
+    <string name="date_picker_title">Дата начала прочтения:</string>
+</resources>
