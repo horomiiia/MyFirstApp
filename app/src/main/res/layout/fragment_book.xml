@@ -1,0 +1,73 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="16dp">
+
+    <EditText
+        android:id="@+id/book_title"
+        android:layout_width="match_parent"
+        android:layout_height="174dp"
+        android:layout_marginBottom="16dp"
+        android:hint="Название книги"
+        android:inputType="text" />
+
+    <Button
+        android:id="@+id/book_date"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginBottom="16dp" />
+
+    <CheckBox
+        android:id="@+id/book_reader"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Прочитана" />
+
+    <Button
+        android:id="@+id/book_report"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="@string/book_report_text"
+        android:drawableLeft="@android:drawable/ic_menu_send"
+        android:padding="12dp" />
+
+    <Button
+        android:id="@+id/book_open_browser"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="8dp"
+        android:text="Открыть книгу в браузере"
+        android:drawableLeft="@android:drawable/ic_menu_search"
+        android:padding="12dp" />
+
+    <Button
+        android:id="@+id/book_select_image"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="8dp"
+        android:text="Выбрать обложку"
+        android:drawableLeft="@android:drawable/ic_menu_gallery"
+        android:padding="12dp" />
+
+    <ImageView
+        android:id="@+id/book_cover"
+        android:layout_width="100dp"
+        android:layout_height="100dp"
+        android:layout_marginTop="8dp"
+        android:src="@android:drawable/ic_menu_gallery"
+        android:scaleType="centerCrop" />
+
+    <Button
+        android:id="@+id/book_send_with_image"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="8dp"
+        android:text="Отправить отчёт с обложкой"
+        android:drawableLeft="@android:drawable/ic_menu_send"
+        android:padding="12dp" />
+
+
+
+</LinearLayout>
