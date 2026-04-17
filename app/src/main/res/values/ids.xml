@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Таймер -->
+    <item name="start_timer_button" type="id" />
+    <item name="stop_timer_button" type="id" />
+    <item name="timer_text" type="id" />
+
+    <!-- Фоновая загрузка -->
+    <item name="progress_bar" type="id" />
+    <item name="progress_text" type="id" />
+    <item name="start_loading_button" type="id" />
+    <item name="cancel_loading_button" type="id" />
+    <item name="result_text" type="id" />
+
+    <!-- Параллельные задачи -->
+    <item name="parallel_progress_1" type="id" />
+    <item name="parallel_progress_2" type="id" />
+    <item name="parallel_progress_3" type="id" />
+    <item name="parallel_text_1" type="id" />
+    <item name="parallel_text_2" type="id" />
+    <item name="parallel_text_3" type="id" />
+    <item name="start_parallel_button" type="id" />
+    <item name="cancel_parallel_button" type="id" />
+    <item name="parallel_result_text" type="id" />
+</resources>
